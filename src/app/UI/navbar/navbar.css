@@ -1,0 +1,10 @@
+.navbar-logo {
+  height: 90px;
+  width: auto;
+}
+
+.navbar-search {
+  width: 40%;
+  min-width: 250px;
+}
+

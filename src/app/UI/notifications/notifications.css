@@ -1,0 +1,26 @@
+.notifications-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+.empty-state {
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+p {
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}

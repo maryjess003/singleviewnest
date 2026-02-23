@@ -1,0 +1,47 @@
+<div class="product-container">
+  <div class="product-wrapper">
+    <!-- Product Image Section -->
+    <div class="image-section">
+      <div class="image-wrapper">
+        <img [src]="singleproduct?.images && singleproduct.images.length > 0 ? singleproduct.images[0] : 'https://via.placeholder.com/600x600?text=No+Image'" alt="Product Image" class="product-img" (error)="$event.target.src='https://via.placeholder.com/600x600?text=Image+Not+Available'">
+      </div>
+    </div>
+
+    <!-- Product Details Section -->
+    <div class="details-section">
+      <h1 class="product-title">{{singleproduct?.title}}</h1>
+      
+      
+
+      <div class="price-section">
+        <span class="current-price">₹{{singleproduct?.price}}</span>
+        
+      </div>
+
+      
+
+      <div class="actions">
+        <button class="btn btn-primary">Add to Cart</button>
+        <button class="btn btn-secondary">♡ Add to Wishlist</button>
+      </div>
+
+      <div class="shipping-info">
+        <div class="info-item">
+          
+          <div>
+            <p class="label">Free Shipping</p>
+            <p class="detail">On orders above ₹500</p>
+          </div>
+        </div>
+        <div class="info-item">
+          
+          <div>
+            <p class="label">Easy Returns</p>
+            <p class="detail">Within 30 days</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  
